@@ -7,3 +7,4 @@ Hands-on web security CTF labs and beginner-friendly writeups covering HTTP fund
 | Lab | Title | Difficulty | Topics | Writeup |
 | :--- | :--- | :--- | :--- | :--- |
 | Day 1 | The Hidden Request | Easy | HTTP, HTTPS, DNS, DevTools, `curl`, Burp Suite | [Day-01-The-Hidden-Request](./Day-01-The-Hidden-Request) |
+

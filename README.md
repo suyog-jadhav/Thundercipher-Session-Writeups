@@ -16,15 +16,14 @@ Beginner-friendly CTF lab writeups, challenge files, and walkthroughs organized 
 ```text
 .
 ├── Cryptography/
+│   ├── README.md                  # Cryptography lab index
+│   ├── REFERENCE.md               # Tools, glossary & key takeaways
 │   ├── Lab1-Classical-Ciphers/
 │   ├── Lab2-Symmetric-Encryption/
 │   ├── Lab3-Asymmetric-Encryption/
 │   ├── Lab4-Hashing-and-Signatures/
 │   ├── Lab5-PKI-and-Certificates/
 │   ├── Lab6-Crypto-Attacks/
-│   ├── WRITEUP-Labs-1-2-4.md
-│   ├── WRITEUP-Lab-3.md
-│   ├── WRITEUP-Labs-5-6.md
 │   └── solve_lab*.py
 ├── Automotive/
 ├── SOC-and-Blue-Team/
@@ -33,3 +32,4 @@ Beginner-friendly CTF lab writeups, challenge files, and walkthroughs organized 
 ```
 
 All challenge flags follow the format `ThunderCipher{...}`.
+

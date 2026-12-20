@@ -1,20 +1,65 @@
 # Cryptography
 
-Beginner-friendly CTF labs, Python solvers, and detailed writeups covering classical ciphers through real-world cryptographic attacks.
+[← Back to Repository Home](../README.md)
 
-## Labs & Writeups
+Beginner-friendly CTF labs, Python solvers, and standalone writeups covering classical ciphers through real-world cryptographic attacks.
 
-| Lab | Topic | Challenge Files | Solver | Writeup |
-| :--- | :--- | :--- | :--- | :--- |
-| Lab 1 | Classical Ciphers | [Lab1-Classical-Ciphers](./Lab1-Classical-Ciphers) | [solve_lab1.py](./solve_lab1.py) | [WRITEUP-Labs-1-2-4.md](./WRITEUP-Labs-1-2-4.md) |
-| Lab 2 | Symmetric Encryption | [Lab2-Symmetric-Encryption](./Lab2-Symmetric-Encryption) | [solve_lab2.py](./solve_lab2.py) | [WRITEUP-Labs-1-2-4.md](./WRITEUP-Labs-1-2-4.md) |
-| Lab 3 | Asymmetric Encryption | [Lab3-Asymmetric-Encryption](./Lab3-Asymmetric-Encryption) | [solve_lab3.py](./solve_lab3.py) | [WRITEUP-Lab-3.md](./WRITEUP-Lab-3.md) |
-| Lab 4 | Hashing & Signatures | [Lab4-Hashing-and-Signatures](./Lab4-Hashing-and-Signatures) | [solve_lab4.py](./solve_lab4.py) | [WRITEUP-Labs-1-2-4.md](./WRITEUP-Labs-1-2-4.md) |
-| Lab 5 | PKI & Certificates | [Lab5-PKI-and-Certificates](./Lab5-PKI-and-Certificates) | [solve_lab5.py](./solve_lab5.py) | [WRITEUP-Labs-5-6.md](./WRITEUP-Labs-5-6.md) |
-| Lab 6 | Crypto Attacks | [Lab6-Crypto-Attacks](./Lab6-Crypto-Attacks) | [solve_lab6.py](./solve_lab6.py) | [WRITEUP-Labs-5-6.md](./WRITEUP-Labs-5-6.md) |
+---
 
-## Setup
+## Lab Index
+
+| Lab | Title | Key Topics | Writeup | Solver |
+| :-: | :--- | :--- | :--- | :--- |
+| **1** | **Classical Ciphers** | Base64, layered encodings, Caesar, Vigenère, substitution | [Read Lab 1 →](./Lab1-Classical-Ciphers/README.md) | [solve_lab1.py](./solve_lab1.py) |
+| **2** | **Symmetric Encryption** | Single-byte XOR, AES-ECB, repeating-key XOR, weak-PIN AES-CBC, nonce reuse | [Read Lab 2 →](./Lab2-Symmetric-Encryption/README.md) | [solve_lab2.py](./solve_lab2.py) |
+| **3** | **Asymmetric Encryption** | RSA 101, small `e`, Fermat factoring, common modulus, Diffie-Hellman + AES | [Read Lab 3 →](./Lab3-Asymmetric-Encryption/README.md) | [solve_lab3.py](./solve_lab3.py) |
+| **4** | **Hashing & Signatures** | Hash cracking, salted PINs, HMAC forgery, RSA signatures, ECDSA nonce reuse | [Read Lab 4 →](./Lab4-Hashing-and-Signatures/README.md) | [solve_lab4.py](./solve_lab4.py) |
+| **5** | **PKI & Certificates** | X.509 inspection, CA chain of trust, encrypted PKCS#8 keys, shared RSA primes | [Read Lab 5 →](./Lab5-PKI-and-Certificates/README.md) | [solve_lab5.py](./solve_lab5.py) |
+| **6** | **Crypto Attacks** | Håstad broadcast, Wiener's attack, time-seeded PRNG, CBC bit-flip, padding oracle | [Read Lab 6 →](./Lab6-Crypto-Attacks/README.md) | [solve_lab6.py](./solve_lab6.py) |
+
+---
+
+## Additional Resources
+
+- **[Tools, Glossary & Key Takeaways](./REFERENCE.md)** — Shared tool reference, term definitions, and root-cause summary across Labs 1–6.
+
+---
+
+## Setup & Running Solvers
 
 ```bash
 pip install -r requirements.txt
 ```
+
+Run any lab's solver from this `Cryptography/` directory:
+
+```bash
+python3 solve_lab1.py Lab1-Classical-Ciphers
+python3 solve_lab2.py Lab2-Symmetric-Encryption
+python3 solve_lab3.py Lab3-Asymmetric-Encryption
+python3 solve_lab4.py Lab4-Hashing-and-Signatures
+python3 solve_lab5.py Lab5-PKI-and-Certificates
+python3 solve_lab6.py Lab6-Crypto-Attacks
+```
+
+> OpenSSL CLI (`openssl x509`, `openssl verify`, `openssl rsa`) is also used in **Lab 5**.
+
+---
+
+## Folder Layout
+
+```text
+Cryptography/
+├── README.md                          <- main index (you are here)
+├── REFERENCE.md                       <- tools, glossary & key takeaways
+├── requirements.txt
+├── Lab1-Classical-Ciphers/README.md   <- Lab 1 writeup + challenge files
+├── Lab2-Symmetric-Encryption/README.md<- Lab 2 writeup + challenge files
+├── Lab3-Asymmetric-Encryption/README.md<- Lab 3 writeup + challenge files
+├── Lab4-Hashing-and-Signatures/README.md<- Lab 4 writeup + challenge files
+├── Lab5-PKI-and-Certificates/README.md<- Lab 5 writeup + challenge files
+├── Lab6-Crypto-Attacks/README.md      <- Lab 6 writeup + challenge files
+└── solve_lab1.py ... solve_lab6.py
+```
+
+All flags follow the format `ThunderCipher{...}`.

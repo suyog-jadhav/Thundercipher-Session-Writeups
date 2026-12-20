@@ -1,3 +1,5 @@
+[← Cryptography Index](../README.md) · [‹ Prev: Lab 2](../Lab2-Symmetric-Encryption/README.md) · [Next: Lab 4 ›](../Lab4-Hashing-and-Signatures/README.md)
+
 # Lab 3 – Asymmetric Encryption: Beginner-Friendly Writeup
 
 ![Category](https://img.shields.io/badge/category-cryptography-blue)
@@ -44,8 +46,8 @@
 ```
 
 ```bash
-pip install -r requirements.txt   # only needed for Challenge 5 (AES)
-python3 solve_lab3.py Lab3-Asymmetric-Encryption
+pip install -r ../requirements.txt   # only needed for Challenge 5 (AES)
+cd .. && python3 solve_lab3.py Lab3-Asymmetric-Encryption
 ```
 
 A **flag** is the hidden secret you hunt for in a CTF (Capture The Flag). Here every flag looks like `ThunderCipher{...}`.
@@ -665,3 +667,9 @@ Every one of these is a real mistake that has appeared in real software.
 ---
 
 <sub>Educational writeup for a university cryptography lab. All challenge data comes from the provided lab files.</sub>
+
+---
+
+| Previous | Index | Next |
+| :--- | :---: | ---: |
+| [‹ Lab 2 — Symmetric Encryption](../Lab2-Symmetric-Encryption/README.md) | [Cryptography Index](../README.md) | [Lab 4 — Hashing and Signatures ›](../Lab4-Hashing-and-Signatures/README.md) |
