@@ -1,0 +1,12 @@
+curve = secp256k1
+hash = sha256 (z = int(sha256(message)))
+Qx = 0x276ef9ab080c7645e613f6a791b715b1832f018ef763b652f912471db71038d9
+Qy = 0x7cac65b1982cb4a9f2bf8a43de08a48cf51b6275b37c8a212ded86e10731685
+
+message1 = Transfer 10 credits to Alice
+r1 = 0x3ec8e3d3d69c76847633ae0ef743f0bb6da0baf1597cc4a998347e2b41188ab6
+s1 = 0xa4c1894efde0ef8fe71b14b6bc4a7d2de6406383db2637c4461eebf05494ee33
+
+message2 = Transfer 99 credits to Bob
+r2 = 0x3ec8e3d3d69c76847633ae0ef743f0bb6da0baf1597cc4a998347e2b41188ab6
+s2 = 0x335c9f40667745f30cef0c91a890b6f4c2a0fd32dfa3f3f6bcaa0b906d736963
