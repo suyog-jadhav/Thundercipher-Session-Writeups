@@ -6,10 +6,10 @@ Beginner-friendly CTF lab writeups, challenge files, and walkthroughs organized 
 
 | Module | Focus Areas | Status |
 | :--- | :--- | :--- |
-| [Cryptography](./Cryptography) | Classical Ciphers, AES, RSA, Hashing, PKI, Crypto Attacks | Labs 1–6 |
+| [Cryptography](./Cryptography) | Classical Ciphers, AES, RSA, Hashing, PKI, Crypto Attacks | Labs 1–7 |
 | [Automotive](./Automotive) | Automotive & Vehicle Security | Upcoming |
 | [SOC & Blue Team](./SOC-and-Blue-Team) | Log Analysis, Detection, Incident Response | Upcoming |
-| [Web Security](./Web-Security) | HTTP, Reconnaissance, SQLi, XSS, IDOR, SSRF | Day 1 |
+| [Web Security](./Web-Security) | HTTP, Reconnaissance, SQLi, XSS, IDOR, SSRF | Upcoming |
 
 ## Repository Structure
 
@@ -24,11 +24,11 @@ Beginner-friendly CTF lab writeups, challenge files, and walkthroughs organized 
 │   ├── Lab4-Hashing-and-Signatures/
 │   ├── Lab5-PKI-and-Certificates/
 │   ├── Lab6-Crypto-Attacks/
+│   ├── Lab7-Final-Challenge/
 │   └── solve_lab*.py
 ├── Automotive/
 ├── SOC-and-Blue-Team/
 └── Web-Security/
-    └── Day-01-The-Hidden-Request/
 ```
 
 All challenge flags follow the format `ThunderCipher{...}`.

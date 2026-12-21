@@ -1,4 +1,4 @@
-[← Cryptography Index](../README.md) · [‹ Prev: Lab 5](../Lab5-PKI-and-Certificates/README.md)
+[← Cryptography Index](../README.md) · [‹ Prev: Lab 5](../Lab5-PKI-and-Certificates/README.md) · [Next: Lab 7 ›](../Lab7-Final-Challenge/README.md)
 
 ## Results at a Glance
 
@@ -427,4 +427,4 @@ A full standalone, runnable version lives in [`Lab6-Crypto-Attacks/question-5/pa
 
 | Previous | Index | Next |
 | :--- | :---: | ---: |
-| [‹ Lab 5 — PKI and Certificates](../Lab5-PKI-and-Certificates/README.md) | [Cryptography Index](../README.md) | [Tools, Glossary & Takeaways →](../REFERENCE.md) |
+| [‹ Lab 5 — PKI and Certificates](../Lab5-PKI-and-Certificates/README.md) | [Cryptography Index](../README.md) | [Lab 7 — Final Challenge ›](../Lab7-Final-Challenge/README.md) |

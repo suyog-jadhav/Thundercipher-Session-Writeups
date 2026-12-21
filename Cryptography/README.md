@@ -16,12 +16,13 @@ Beginner-friendly CTF labs, Python solvers, and standalone writeups covering cla
 | **4** | **Hashing & Signatures** | Hash cracking, salted PINs, HMAC forgery, RSA signatures, ECDSA nonce reuse | [Read Lab 4 →](./Lab4-Hashing-and-Signatures/README.md) | [solve_lab4.py](./solve_lab4.py) |
 | **5** | **PKI & Certificates** | X.509 inspection, CA chain of trust, encrypted PKCS#8 keys, shared RSA primes | [Read Lab 5 →](./Lab5-PKI-and-Certificates/README.md) | [solve_lab5.py](./solve_lab5.py) |
 | **6** | **Crypto Attacks** | Håstad broadcast, Wiener's attack, time-seeded PRNG, CBC bit-flip, padding oracle | [Read Lab 6 →](./Lab6-Crypto-Attacks/README.md) | [solve_lab6.py](./solve_lab6.py) |
+| **7** | **Final Challenge** | Stacked encodings, multi-prime RSA, LCG stream cipher, Vigenère + RSA + AES chain | [Read Lab 7 →](./Lab7-Final-Challenge/README.md) | [solve_lab7.py](./solve_lab7.py) |
 
 ---
 
 ## Additional Resources
 
-- **[Tools, Glossary & Key Takeaways](./REFERENCE.md)** — Shared tool reference, term definitions, and root-cause summary across Labs 1–6.
+- **[Tools, Glossary & Key Takeaways](./REFERENCE.md)** — Shared tool reference, term definitions, and root-cause summary across Labs 1–7.
 
 ---
 
@@ -40,6 +41,7 @@ python3 solve_lab3.py Lab3-Asymmetric-Encryption
 python3 solve_lab4.py Lab4-Hashing-and-Signatures
 python3 solve_lab5.py Lab5-PKI-and-Certificates
 python3 solve_lab6.py Lab6-Crypto-Attacks
+python3 solve_lab7.py Lab7-Final-Challenge
 ```
 
 > OpenSSL CLI (`openssl x509`, `openssl verify`, `openssl rsa`) is also used in **Lab 5**.
@@ -59,7 +61,8 @@ Cryptography/
 ├── Lab4-Hashing-and-Signatures/README.md<- Lab 4 writeup + challenge files
 ├── Lab5-PKI-and-Certificates/README.md<- Lab 5 writeup + challenge files
 ├── Lab6-Crypto-Attacks/README.md      <- Lab 6 writeup + challenge files
-└── solve_lab1.py ... solve_lab6.py
+├── Lab7-Final-Challenge/README.md     <- Lab 7 writeup + challenge files
+└── solve_lab1.py ... solve_lab7.py
 ```
 
 All flags follow the format `ThunderCipher{...}`.
